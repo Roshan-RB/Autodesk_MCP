@@ -25,7 +25,7 @@ An MCP (Model Context Protocol) server that gives AI assistants and coding agent
 
 ## What This Project Does
 
-The Autodesk Alias Programmers' Interfaces documentation is scraped from the official Autodesk help site and stored locally as structured JSON files. At startup, the server loads the generated documentation pages, strips unnecessary data to save memory, builds runtime section-aware chunks, derives metadata, and creates a search index for fast relevance-ranked retrieval.
+The Autodesk Alias API documentation is scraped from the official Autodesk help site and stored locally as structured JSON files. At startup, the server loads the generated documentation pages, strips unnecessary data to save memory, builds runtime section-aware chunks, derives metadata, and creates a search index for fast relevance-ranked retrieval.
 
 The purpose of this project is straightforward:
 
