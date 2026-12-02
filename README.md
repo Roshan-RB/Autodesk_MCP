@@ -1,6 +1,17 @@
-# Autodesk Alias Programmers' Interfaces (API) MCP Server
+# Autodesk Alias MCP Server
 
-An MCP (Model Context Protocol) server that gives AI assistants and coding agents searchable access to the **Autodesk Alias Programmers' Interfaces (API)** documentation. It can be used with **any MCP-compatible client**, including tools such as Codex, Cursor, Claude Code, and similar environments.
+> [!IMPORTANT]
+> **Looking for the official Autodesk Alias MCP Server?**
+>
+> This repository is an early, independent proof of concept aimed at making Autodesk Alias API documentation easily accessible through MCP.
+>
+> Autodesk has since introduced its own official Alias MCP Server, currently in public beta. You can find more information [here](https://help.autodesk.com/view/ADSKMCP/ENU/?guid=aliasmcp).
+>
+> However, if you're curious about how MCP servers work, how to build one yourself, or how to make documentation accessible to AI agents, this project can still serve as a useful starting point.
+>
+> Feel free to explore, experiment, and give it a try!
+
+An MCP (Model Context Protocol) server that gives AI assistants and coding agents searchable access to the **Autodesk Alias (API)** documentation. It can be used with **any MCP-compatible client**, including tools such as Codex, Cursor, Claude Code, and similar environments.
 
 > ⚠️ **Disclaimer:** This is an unofficial, personal project. It is not affiliated with, endorsed by, or supported by Autodesk Inc.
 
